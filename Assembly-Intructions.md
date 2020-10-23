@@ -19,6 +19,7 @@ To solder the pins, please use the [pin holder](https://github.com/PO-MIDI-Adapt
 ![](https://github.com/PO-MIDI-Adapter/midi-adapter-v2-hardware/blob/main/photos/assembly/08.jpg)
 
 # Step 4 : Solder the DIP sockets
+If you're planning to use the case, do not solder the 6 PIN DIP Socket. It would make the board too tall. Instead solder the IC chip directly to the board.
 ![](https://github.com/PO-MIDI-Adapter/midi-adapter-v2-hardware/blob/main/photos/assembly/09.jpg)
 
 # Step 5 : Solder the male pin headers for the Teensy 4.1.
