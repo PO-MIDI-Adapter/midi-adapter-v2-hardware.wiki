@@ -1,7 +1,13 @@
-Checkout the BOM in [README](https://github.com/PO-MIDI-Adapter/midi-adapter-v2-hardware) to see which component goes where
+Checkout the BOM in [README](https://github.com/PO-MIDI-Adapter/midi-adapter-v2-hardware) to see components placement
+
+### If you bought the board from [Tindie](https://www.tindie.com/products/21446/)
+
+Skip to step 3, if you bought the partially assembled board
+
+Skip to step 5, if you bought the fully assembled board
 
 # Step 1 : Solder the Pogo pins
-### If you bought the board from [Tindie](https://www.tindie.com/products/bobthesheep/pocket-operator-midi-adapter/), skip this step
+
 
 To solder the pins, please use the [pin holder](https://github.com/PO-MIDI-Adapter/midi-adapter-v2-hardware/tree/main/cad/stl/soldering_rigl). Place the board on top of the pin holder, then insert all the pogo pins. Solder all the pogo pins
 ![](https://github.com/PO-MIDI-Adapter/midi-adapter-v2-hardware/blob/main/photos/assembly/01.jpg)
