@@ -29,7 +29,7 @@ If you're planning to use the case, do not solder the 6 PIN DIP Socket. It would
 ![](https://github.com/PO-MIDI-Adapter/midi-adapter-v2-hardware/blob/main/photos/assembly/09.jpg)
 
 # Step 5 : Solder the male pin headers for the Teensy 4.1.
-###Please note the orientation. The long sides of the headers should be facing up.
+### Please note the orientation. The long sides of the headers should be facing up.
 ![](https://github.com/PO-MIDI-Adapter/midi-adapter-v2-hardware/blob/main/photos/assembly/010.jpg)
 ![](https://github.com/PO-MIDI-Adapter/midi-adapter-v2-hardware/blob/main/photos/assembly/010_5.jpg)
 
